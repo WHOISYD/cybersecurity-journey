@@ -25,6 +25,7 @@ My study notes as I move into IT and cybersecurity. I write everything here in m
 | [SC-900/](SC-900/) | Microsoft Security, Compliance, and Identity Fundamentals |
 | [SC-900/01-security-concepts.md](SC-900/01-security-concepts.md) | Zero Trust, CIA triad, defense in depth, shared responsibility, authentication vs. authorization, MFA |
 | [SC-900/02-entra-id.md](SC-900/02-entra-id.md) | Microsoft Entra ID in depth: identities, external identities, authentication methods, SSPR, Conditional Access, ID Protection, PIM, access reviews, RBAC, plus a self-check quiz |
+| [SC-900/03-review-cia-and-shared-responsibility.md](SC-900/03-review-cia-and-shared-responsibility.md) | Review: CIA triad and the shared responsibility model across IaaS, PaaS, and SaaS |
 
 ## Progress log
 
@@ -32,6 +33,7 @@ My study notes as I move into IT and cybersecurity. I write everything here in m
 |------|----------------|
 | 2026-12-08 | SC-900 core concepts (Zero Trust, CIA triad, authentication, MFA, Microsoft Sentinel) and a deep dive on Microsoft Entra ID |
 | 2026-12-08 | SC-900 review: B2B guest access vs. managed identities |
+| 2026-12-09 | SC-900 review: CIA triad and shared responsibility model |
 
 ## What's next
 
