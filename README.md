@@ -28,9 +28,9 @@ My study notes as I move into IT and cybersecurity. I write everything here in m
 
 ## Progress log
 
-| Date | What I studied | Result |
-|------|----------------|--------|
-| 2026-12-08 | SC-900 practice quiz (Zero Trust, authentication, Sentinel, MFA, CIA triad); Entra ID deep dive; Entra quiz | 5/5 on the SC-900 practice quiz; 5/6 on the Entra quiz (missed B2B vs. managed identity) |
+| Date | What I studied |
+|------|----------------|
+| 2026-12-08 | SC-900 core concepts (Zero Trust, CIA triad, authentication, MFA, Microsoft Sentinel) and a deep dive on Microsoft Entra ID |
 
 ## What's next
 
