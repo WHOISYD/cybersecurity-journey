@@ -257,6 +257,24 @@ From broadest to narrowest:
 
 ---
 
+## Review: B2B Guest Access vs. Managed Identities
+
+*Short review from my study session on December 8, 2026.*
+
+| | B2B guest access | Managed identities |
+|---|------------------|--------------------|
+| **Who it's for** | **People** from outside the organization | **Apps and Azure resources** |
+| **Example** | A vendor's employee who needs access to one of your SharePoint sites or Teams | An Azure Function that needs to read secrets from Key Vault or data from a storage account |
+| **How they sign in** | With **their own** work, school, or personal account | Azure gives the resource its own identity, so **no credentials are stored in code** |
+| **Who manages the password/credentials** | The guest's **home organization or provider** | **Azure**, which manages and rotates them automatically |
+| **What you control** | **What the guest can access** in your tenant | Which Azure resources the identity can access |
+
+- There are two kinds of managed identity: **system-assigned** (tied to one resource) and **user-assigned** (standalone, can be shared across multiple resources).
+
+> **Memory trick:** **Guest = Guy from another company.** **Managed identity = Machine.** If it's a person, think B2B. If it's an app or Azure resource, think managed identity.
+
+---
+
 ## Self-Check Quiz
 
 1. A company wants admins to get Global Admin rights for only 2 hours when needed. Which feature does that?
