@@ -31,10 +31,12 @@ My study notes as I move into IT and cybersecurity. I write everything here in m
 | Date | What I studied |
 |------|----------------|
 | 2026-12-08 | SC-900 core concepts (Zero Trust, CIA triad, authentication, MFA, Microsoft Sentinel) and a deep dive on Microsoft Entra ID |
+| 2026-12-08 | SC-900 review: B2B guest access vs. managed identities |
 
 ## What's next
 
-- **Defender and Sentinel:** threat protection, the largest part of the SC-900 exam
+- **SC-900 Week 1 module**
+- **Microsoft security solutions:** Defender, Sentinel, and Defender for Cloud (threat protection, the largest part of the SC-900 exam)
 - **Purview:** compliance, data protection, and governance
 - **After SC-900:** CompTIA A+ (Core 1 and Core 2), then CompTIA Security+
 
